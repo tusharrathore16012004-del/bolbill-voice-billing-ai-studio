@@ -1,0 +1,6 @@
+{
+  "name": "BolBill",
+  "description": "Fast voice-based billing in Hindi and English with AI item extraction, editable GST/discount ledger, and printable receipts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
